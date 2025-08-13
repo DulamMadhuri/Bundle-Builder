@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bundle Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <!-- Product Grid -->
+    <section class="products"></section>
+
+    <!-- Sidebar -->
+    <aside class="bundle-sidebar">
+      <h2>Create a Bundle</h2>
+      <p class="progress-text">0/3 items added</p>
+      <div class="progress-bar">
+        <div class="progress-fill"></div>
+      </div>
+
+      <div class="bundle-items"></div>
+
+      <div class="pricing">
+        <p>Discount: <span class="discount-amount">$0.00</span></p>
+        <p>Subtotal: <span class="subtotal">$0.00</span></p>
+      </div>
+
+      <button class="cta-btn" disabled>Add Bundle to Cart</button>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
